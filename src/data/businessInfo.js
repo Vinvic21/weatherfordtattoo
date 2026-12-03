@@ -10,7 +10,7 @@ export const business = {
   phoneDisplay: '+1 682-290-5009',
   phoneHref: 'tel:+16822905009',
   // Booking happens on WhatsApp. The message below opens pre-filled and ready to send.
-  whatsappNumber: '13372553617',
+  whatsappNumber: '19367581151',
   facebook: 'https://www.facebook.com/p/Weatherford-Tattoo-Company-61578340625923/',
   hours: [
     { day: 'Monday', time: '2 – 10 pm' },

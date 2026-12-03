@@ -1,5 +1,6 @@
 import { useState } from 'react'
-import { business } from '../data/businessInfo.js'
+import { business, whatsappHref } from '../data/businessInfo.js'
+import WhatsAppIcon from './WhatsAppIcon.jsx'
 
 const links = [
   { href: '#about', label: 'About' },
@@ -25,7 +26,9 @@ export default function Header() {
             ))}
           </ul>
         </nav>
-        <a className="btn btn-sm hide-sm" href={business.phoneHref}>Call {business.phoneDisplay}</a>
+        <a className="btn btn-wa btn-sm hide-sm" href={whatsappHref} target="_blank" rel="noopener noreferrer">
+          <WhatsAppIcon size={18} /> Book on WhatsApp
+        </a>
         <button
           type="button"
           className="menu-btn"

@@ -9,6 +9,8 @@ export const business = {
   postalCode: '76088',
   phoneDisplay: '+1 682-290-5009',
   phoneHref: 'tel:+16822905009',
+  // Booking happens on WhatsApp. The message below opens pre-filled and ready to send.
+  whatsappNumber: '13372553617',
   facebook: 'https://www.facebook.com/p/Weatherford-Tattoo-Company-61578340625923/',
   hours: [
     { day: 'Monday', time: '2 – 10 pm' },
@@ -20,6 +22,13 @@ export const business = {
     { day: 'Sunday', time: '2 – 8 pm' }
   ]
 }
+
+export const whatsappMessage =
+  `Hello ${business.name}! \u{1F44B} I'd like to book a tattoo appointment. ` +
+  `Please let me know your next available dates and what you need from me (idea, size and placement). Thank you!`
+
+export const whatsappHref =
+  `https://wa.me/${business.whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`
 
 export const fullAddress = `${business.street}, ${business.city}, ${business.region} ${business.postalCode}`
 export const directionsHref =

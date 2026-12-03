@@ -1,5 +1,6 @@
 import useReveal from './useReveal.js'
-import { business, directionsHref } from '../data/businessInfo.js'
+import { business, directionsHref, whatsappHref } from '../data/businessInfo.js'
+import WhatsAppIcon from './WhatsAppIcon.jsx'
 
 export default function Visit() {
   const ref = useReveal()
@@ -20,10 +21,12 @@ export default function Visit() {
               {business.city}, {business.region} {business.postalCode}
             </address>
             <p><a className="link" href={directionsHref} target="_blank" rel="noopener noreferrer">Get directions on Google Maps</a></p>
-            <h3>Contact</h3>
-            <p><a className="link" href={business.phoneHref}>{business.phoneDisplay}</a></p>
-            <p className="muted">Open seven days a week for walk-ins and custom appointment-based work. Call or message on Facebook to book.</p>
+            <h3>Book an appointment</h3>
+            <p className="muted">Open seven days a week for walk-ins and custom appointment-based work. To book, tap the button and send the message that is already written for you.</p>
             <div className="actions">
+              <a className="btn btn-wa btn-sm" href={whatsappHref} target="_blank" rel="noopener noreferrer">
+                <WhatsAppIcon size={18} /> Book on WhatsApp
+              </a>
               <a className="btn btn-sm" href={business.facebook} target="_blank" rel="noopener noreferrer">Facebook</a>
             </div>
           </div>
@@ -40,7 +43,7 @@ export default function Visit() {
                 ))}
               </tbody>
             </table>
-            <p className="muted">Hours can differ on public holidays. Please call to confirm.</p>
+            <p className="muted">Hours can differ on public holidays. Please message us on WhatsApp to confirm.</p>
           </div>
         </div>
       </div>

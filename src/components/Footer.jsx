@@ -1,4 +1,5 @@
-import { business, fullAddress } from '../data/businessInfo.js'
+import { business, fullAddress, whatsappHref } from '../data/businessInfo.js'
+import WhatsAppIcon from './WhatsAppIcon.jsx'
 
 export default function Footer() {
   return (
@@ -7,7 +8,7 @@ export default function Footer() {
         <div>
           <strong>{business.name}</strong>
           <address>{fullAddress}</address>
-          <a className="link" href={business.phoneHref}>{business.phoneDisplay}</a>
+          <a className="link" href={whatsappHref} target="_blank" rel="noopener noreferrer"><WhatsAppIcon size={16} /> Book on WhatsApp</a>
         </div>
         <ul className="foot-links">
           <li><a href="#about">About</a></li>

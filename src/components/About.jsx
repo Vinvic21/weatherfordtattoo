@@ -1,5 +1,6 @@
 import useReveal from './useReveal.js'
-import { business } from '../data/businessInfo.js'
+import { business, whatsappHref } from '../data/businessInfo.js'
+import WhatsAppIcon from './WhatsAppIcon.jsx'
 
 export default function About() {
   const ref = useReveal()
@@ -15,7 +16,7 @@ export default function About() {
           </p>
           <p>
             Browse the gallery to see a range of black and grey, fine-line, blackwork and colour
-            pieces, then call or stop by to talk through your idea. Piercing is available as well.
+            pieces, then book on WhatsApp or stop by to talk through your idea. Piercing is available as well.
           </p>
           <ul className="tags">
             <li className="clay-sm">Tattoos</li>
@@ -23,6 +24,14 @@ export default function About() {
             <li className="clay-sm">Walk-ins</li>
             <li className="clay-sm">Custom appointments</li>
           </ul>
+          <ol className="book-steps">
+            <li><strong>Tap</strong> Book on WhatsApp.</li>
+            <li><strong>Send</strong> the message that is already written for you.</li>
+            <li><strong>Chat</strong> with the shop to agree your design and date.</li>
+          </ol>
+          <a className="btn btn-wa" href={whatsappHref} target="_blank" rel="noopener noreferrer">
+            <WhatsAppIcon size={20} /> Book on WhatsApp
+          </a>
         </div>
         <figure className="about-photo clay">
           <img src="/images/needle-closeup.webp" width="678" height="710" loading="lazy"

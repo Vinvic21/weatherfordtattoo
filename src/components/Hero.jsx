@@ -1,4 +1,5 @@
-import { business, directionsHref } from '../data/businessInfo.js'
+import { directionsHref, whatsappHref } from '../data/businessInfo.js'
+import WhatsAppIcon from './WhatsAppIcon.jsx'
 
 export default function Hero() {
   return (
@@ -14,10 +15,12 @@ export default function Hero() {
         </h1>
         <p className="lede">
           Open seven days a week for walk-ins and custom, appointment-based work. Stop by the shop
-          or reach out to book your next piece.
+          or tap Book on WhatsApp to send the shop a ready-made booking message.
         </p>
         <div className="actions">
-          <a className="btn" href={business.phoneHref}>Call {business.phoneDisplay}</a>
+          <a className="btn btn-wa" href={whatsappHref} target="_blank" rel="noopener noreferrer">
+            <WhatsAppIcon size={20} /> Book on WhatsApp
+          </a>
           <a className="btn btn-ghost" href={directionsHref} target="_blank" rel="noopener noreferrer">Get directions</a>
         </div>
       </div>
